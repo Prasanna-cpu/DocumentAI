@@ -3,10 +3,7 @@ package com.spring.documentai.entity;
 
 import com.spring.documentai.enums.DocumentStatus;
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
@@ -17,6 +14,7 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @Entity
 @Table(name = "document_meta_data")
+@Builder
 public class DocumentMetadata extends BaseEntity implements Serializable {
 
     @Id
